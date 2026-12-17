@@ -1,0 +1,47 @@
+title: "Yuchan Lee (이유찬) — Machine Learning Research"
+description: "Yuchan Lee (이유찬), incoming master's student at KAIST. Research in machine learning, time-series modeling, representation learning, and test-time adaptation."
+lang: en
+url: https://chan-ee.github.io
+baseurl: ""
+timezone: Asia/Seoul
+theme: al_folio_core
+
+al_folio:
+  api_version: 1
+  style_engine: tailwind
+  tailwind:
+    version: 4.1.18
+    preflight: false
+    css_entry: assets/tailwind/app.css
+  distill:
+    engine: distillpub-template
+    source: al-org-dev/distill-template#al-folio
+    allow_remote_loader: false
+
+plugins:
+  - al_folio_core
+  - jekyll/scholar
+  - jekyll-sitemap
+
+collections:
+  news:
+    output: false
+
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - _config.pages.yml
+  - LICENSE
+  - README.md
+  - vendor
+
+scholar:
+  first_name: [Yuchan, Y.-C.]
+  last_name: [Lee]
+  locale: en
+  source: /_bibliography/
+  bibliography: papers.bib
+  bibliography_template: draft-publication
+  sort_by: year
+  order: descending
+  group_by: none

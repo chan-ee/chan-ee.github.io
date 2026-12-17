@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="{{ site.lang }}">
+<head>
+  {% include draft-head.html %}
+  <script src="{{ '/assets/js/theme-toggle.js' | relative_url }}"></script>
+  <link rel="stylesheet" href="{{ '/assets/css/site.css' | relative_url }}">
+</head>
+<body>
+{% assign profile = site.data.profile %}
+<a class="skip-link" href="#main">Skip to content</a>
+<header>
+  <div class="nav-inner">
+    <a class="brand" href="#about" aria-label="{{ profile.name }}, Home">{{ profile.name }}</a>
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#publications">Publications</a>
+      <a href="#experience">Experience</a>
+      <a href="#honors">Honors</a>
+      <button type="button" class="theme" id="theme" aria-label="Switch to dark theme" title="Switch color theme" hidden>◐</button>
+    </nav>
+  </div>
+</header>
+<main id="main" tabindex="-1">
+  {{ content }}
+</main>
+<footer>
+  <span>© {{ profile.name }} · Last updated {{ profile.last_updated | date: "%B %Y" }}</span>
+  <a href="#about">Back to top <span aria-hidden="true">↑</span></a>
+</footer>
+</body>
+</html>

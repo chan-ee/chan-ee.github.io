@@ -1,0 +1,58 @@
+name: Yuchan Lee
+given_name: Yuchan
+family_name: Lee
+korean_name: 이유찬
+alternate_names: [이유찬, Lee Yu Chan]
+last_updated: 2026-12-18
+google_site_verification: ""
+
+contact:
+  - label: Email
+    url: mailto:leeyuchan02@gmail.com
+  - label: LinkedIn
+    url: https://www.linkedin.com/in/yuchan-lee-1ab75a325
+    external: true
+  - label: Tech Blog
+    url: https://uchanee.tistory.com/
+    external: true
+
+github: https://github.com/chan-ee
+knows_about:
+  - Machine learning
+  - Representation learning
+  - Time-series modeling
+  - Test-time adaptation
+  - Robustness
+  - Multimodal learning
+
+experience:
+  - title: Korea Advanced Institute of Science and Technology (KAIST)
+    detail: Incoming master's student · Data Science & AI Lab (DSAIL) · Advisor Prof. Chanyoung Park
+    date: Feb 2027 (incoming)
+  - title: Sungkyunkwan University (SKKU)
+    detail: B.S. in Systems Management Engineering
+    date: 2021 – 2027 (expected)
+  - title: Seoul National University
+    detail: Research intern · Time-series representation learning and foundation-model analysis
+    date: "2026"
+  - title: KAIST — Data Science & AI Lab (DSAIL)
+    detail: Research intern · Temporal graphs and recommendation
+    date: Winter 2025–26
+  - title: SKKU — Quality Engineering Lab
+    detail: Research intern · Causal inference, industrial sensor data, and drift-aware monitoring
+    date: "2025"
+
+honors:
+  - title: LG Aimers 7th AI Hackathon — Grand Prize
+    rank: 1st of 2,570 teams
+    detail: Team lead · Minister of Employment and Labor Award
+    date: "2025"
+  - title: Global Quantum AI Competition — Silver Prize
+    rank: 3rd of 226
+    date: "2026"
+  - title: Dean's List, Sungkyunkwan University
+    detail: Spring and fall semesters
+    date: "2025"
+  - title: Academic Excellence Scholarship
+    detail: Sungkyunkwan University · Top 2%
+    date: Undergraduate

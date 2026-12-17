@@ -1,0 +1,37 @@
+{%- assign profile = site.data.profile -%}
+{%- assign canonical = page.url | absolute_url -%}
+{%- assign contact_profiles = profile.contact | where: 'external', true | map: 'url' | push: profile.github -%}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ site.title | escape }}</title>
+<meta name="description" content="{{ site.description | escape }}">
+<meta name="theme-color" content="#fcfcfd">
+<link rel="canonical" href="{{ canonical }}">
+<meta property="og:type" content="website">
+<meta property="og:title" content="{{ site.title | escape }}">
+<meta property="og:description" content="{{ site.description | escape }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:site_name" content="{{ profile.name | escape }}">
+<meta name="twitter:card" content="summary">
+{% if profile.google_site_verification != empty -%}
+<meta name="google-site-verification" content="{{ profile.google_site_verification | escape }}">
+{%- endif %}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": {{ canonical | jsonify }},
+  "dateModified": {{ profile.last_updated | date: '%Y-%m-%d' | jsonify }},
+  "mainEntity": {
+    "@type": "Person",
+    "name": {{ profile.name | jsonify }},
+    "givenName": {{ profile.given_name | jsonify }},
+    "familyName": {{ profile.family_name | jsonify }},
+    "alternateName": {{ profile.alternate_names | jsonify }},
+    "description": {{ site.description | jsonify }},
+    "url": {{ canonical | jsonify }},
+    "sameAs": {{ contact_profiles | jsonify }},
+    "knowsAbout": {{ profile.knows_about | jsonify }}
+  }
+}
+</script>

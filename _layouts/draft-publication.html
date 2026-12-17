@@ -1,0 +1,37 @@
+{% assign venue = entry.journal | default: entry.booktitle | default: entry.howpublished %}
+{% assign equal_contributors = entry.equal_contributors | default: 0 | plus: 0 %}
+{% assign title = entry.title | strip_html | escape %}
+<article class="pub" id="{{ entry.key | escape }}">
+  <span class="venue">{{ entry.abbr | default: entry.year | escape }}</span>
+  <div>
+    <h3>{% if entry.paper %}<a href="{{ entry.paper | escape }}">{{ title }}</a>{% else %}{{ title }}{% endif %}</h3>
+    {% if entry.author_array.size > 0 %}
+    <p class="pub-authors">
+      {%- for author in entry.author_array -%}
+        {%- assign first = author.first | strip -%}
+        {%- assign last = author.last | strip -%}
+        {%- capture author_name -%}{{ first }} {{ last }}{%- endcapture -%}
+        {%- if last == 'others' -%}
+          et al.
+        {%- elsif site.scholar.first_name contains first and site.scholar.last_name contains last -%}
+          <span class="author">{{ author_name | strip | escape }}</span>
+        {%- else -%}
+          {{ author_name | strip | escape }}
+        {%- endif -%}
+        {%- if forloop.index <= equal_contributors -%}<sup title="Co-first author">*</sup>{%- endif -%}
+        {%- unless forloop.last %}, {% endunless -%}
+      {%- endfor -%}
+      {%- if equal_contributors > 0 %} · * Equal contribution (co-first authors){% endif -%}
+    </p>
+    {% endif %}
+    <p>{{ venue | escape }}, {{ entry.year }}{% if entry.status %} · {{ entry.status | escape }}{% endif %}</p>
+    {% if entry.summary %}<p class="summary">{{ entry.summary | escape }}</p>{% endif %}
+    {% if entry.paper or entry.code or entry.project %}
+    <p class="links">
+      {% if entry.paper %}<a href="{{ entry.paper | escape }}">{{ entry.paper_label | default: 'Paper' | escape }} <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if entry.code %}<a href="{{ entry.code | escape }}">Code <span aria-hidden="true">↗</span></a>{% endif %}
+      {% if entry.project %}<a href="{{ entry.project | escape }}">Project <span aria-hidden="true">↗</span></a>{% endif %}
+    </p>
+    {% endif %}
+  </div>
+</article>
