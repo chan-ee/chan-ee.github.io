@@ -33,6 +33,21 @@ permalink: /
   {% include selected_papers.liquid %}
 </section>
 
+<section id="ongoing-research" aria-labelledby="ongoing-research-title">
+  <h2 id="ongoing-research-title">Ongoing research</h2>
+  <div class="publications">
+    {% for item in profile.ongoing_research %}
+    <article class="pub">
+      <span class="venue">{{ item.status | escape }}</span>
+      <div>
+        <h3>{{ item.topic | escape }}</h3>
+        <p class="summary">{{ item.summary | escape }}</p>
+      </div>
+    </article>
+    {% endfor %}
+  </div>
+</section>
+
 <section id="experience" aria-labelledby="experience-title">
   <h2 id="experience-title">Education &amp; research experience</h2>
   <ul class="timeline" role="list">
