@@ -3,15 +3,22 @@ layout: draft-home
 permalink: /
 ---
 {% assign profile = site.data.profile %}
-<div class="intro" id="about">
-  <h1>{{ profile.name }} <span class="native-name" lang="ko">{{ profile.korean_name }}</span></h1>
-  <p class="affiliation">Incoming M.S. Student at KAIST (2027)<br>Final-year undergraduate at Sungkyunkwan University</p>
-  <p>I am interested in <strong>how machine learning models can remain reliable when the data they encounter changes after training.</strong> My research focuses on understanding model failures and developing principled approaches to generalization and adaptation.</p>
-  <p class="interest"><strong>Research interests:</strong> Representation learning, time-series modeling, multimodal learning, and test-time adaptation.</p>
-  <div class="profile-links">
-    {% for link in profile.contact %}
-    <a href="{{ link.url | escape }}">{{ link.label }}{% if link.external %} <span aria-hidden="true">↗</span>{% endif %}</a>
-    {% endfor %}
+<div class="intro{% if profile.photo %} intro-with-photo{% endif %}" id="about">
+  <div>
+    <h1>{{ profile.name }} <span class="native-name" lang="ko">{{ profile.korean_name }}</span></h1>
+    <p class="affiliation">Incoming M.S. Student at KAIST (2027)<br>Final-year undergraduate at Sungkyunkwan University</p>
+  </div>
+  {% if profile.photo %}
+  <img class="profile-photo" src="{{ profile.photo.path | relative_url }}" alt="Portrait of {{ profile.name | escape }}" width="{{ profile.photo.width }}" height="{{ profile.photo.height }}">
+  {% endif %}
+  <div class="intro-details">
+    <p>I enjoy tackling challenging research questions with simple, effective approaches.</p>
+    <p class="interest"><strong>Research interests:</strong> Representation learning, multimodal learning, and robust generalization.</p>
+    <div class="profile-links">
+      {% for link in profile.contact %}
+      <a href="{{ link.url | escape }}">{{ link.label }}{% if link.external %} <span aria-hidden="true">↗</span>{% endif %}</a>
+      {% endfor %}
+    </div>
   </div>
 </div>
 
@@ -48,19 +55,14 @@ permalink: /
   </div>
 </section>
 
+<section id="education" aria-labelledby="education-title">
+  <h2 id="education-title">Education</h2>
+  {% include draft-timeline.html items=profile.education %}
+</section>
+
 <section id="experience" aria-labelledby="experience-title">
-  <h2 id="experience-title">Education &amp; research experience</h2>
-  <ul class="timeline" role="list">
-    {% for item in profile.experience %}
-    <li>
-      <div>
-        <h3>{{ item.title | escape }}</h3>
-        {% if item.detail %}<p>{{ item.detail | escape }}</p>{% endif %}
-      </div>
-      <span class="date">{{ item.date }}</span>
-    </li>
-    {% endfor %}
-  </ul>
+  <h2 id="experience-title">Research experience</h2>
+  {% include draft-timeline.html items=profile.experience %}
 </section>
 
 <section id="honors" aria-labelledby="honors-title">

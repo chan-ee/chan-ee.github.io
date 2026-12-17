@@ -28,6 +28,7 @@
     "givenName": {{ profile.given_name | jsonify }},
     "familyName": {{ profile.family_name | jsonify }},
     "alternateName": {{ profile.alternate_names | jsonify }},
+    {% if profile.photo %}"image": {{ profile.photo.path | absolute_url | jsonify }},{% endif %}
     "description": {{ site.description | jsonify }},
     "url": {{ canonical | jsonify }},
     "sameAs": {{ contact_profiles | jsonify }},

@@ -6,6 +6,11 @@ alternate_names: [이유찬, Lee Yu Chan]
 last_updated: 2026-12-18
 google_site_verification: ""
 
+photo:
+  path: /assets/img/yuchan-lee.jpg
+  width: 413
+  height: 531
+
 contact:
   - label: Email
     url: mailto:leeyuchan02@gmail.com
@@ -33,13 +38,17 @@ ongoing_research:
     status: Under review
     summary: Combining time-series and tabular biometric signals to detect anomalies and generate personalized feedback.
 
-experience:
+education:
   - title: Korea Advanced Institute of Science and Technology (KAIST)
     detail: Incoming master's student · Data Science & AI Lab (DSAIL) · Advisor Prof. Chanyoung Park
     date: Feb 2027 (incoming)
   - title: Sungkyunkwan University (SKKU)
     detail: B.S. in Systems Management Engineering
     date: 2021 – 2027 (expected)
+  - title: SKKU Student Fellow
+    date: Fall 2026
+
+experience:
   - title: Seoul National University
     detail: Research intern · Time-series representation learning and foundation-model analysis
     date: "2026"
@@ -49,8 +58,6 @@ experience:
   - title: SKKU — Quality Engineering Lab
     detail: Research intern · Causal inference, industrial sensor data, and drift-aware monitoring
     date: "2025"
-  - title: SKKU Student Fellow
-    date: Fall 2026
 
 honors:
   - title: LG Aimers 7th AI Hackathon — Grand Prize
