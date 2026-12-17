@@ -40,13 +40,11 @@ ongoing_research:
 
 education:
   - title: Korea Advanced Institute of Science and Technology (KAIST)
-    detail: Incoming master's student · Data Science & AI Lab (DSAIL) · Advisor Prof. Chanyoung Park
+    detail: Incoming M.S. student · Department of AX, College of AI
     date: Feb 2027 (incoming)
   - title: Sungkyunkwan University (SKKU)
     detail: B.S. in Systems Management Engineering
     date: 2021 – 2027 (expected)
-  - title: SKKU Student Fellow
-    date: Fall 2026
 
 experience:
   - title: Seoul National University — Data AI Lab
@@ -63,6 +61,7 @@ honors:
   - title: LG Aimers 7th AI Hackathon — Grand Prize
     rank: 1st place
     detail: Team lead · Minister of Employment and Labor Award
+    summary: Developed a robust time-series forecasting model for menu demand.
     date: "2025"
   - title: Global Quantum AI Competition — Silver Prize
     rank: 3rd of 226
@@ -73,3 +72,5 @@ honors:
   - title: Academic Excellence Scholarship
     detail: Sungkyunkwan University · Top 3% (Fall 2025) · Top 5% (Fall 2022 and Spring 2026)
     date: Undergraduate
+  - title: SKKU Student Fellow
+    date: Fall 2026
