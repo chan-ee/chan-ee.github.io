@@ -49,15 +49,15 @@ education:
     date: Fall 2026
 
 experience:
-  - title: Seoul National University
+  - title: Seoul National University — Data AI Lab
     detail: Research intern · Time-series representation learning and foundation-model analysis
-    date: "2026"
+    date: Jul – Sep 2026
   - title: KAIST — Data Science & AI Lab (DSAIL)
     detail: Research intern · Temporal graphs and recommendation
-    date: Winter 2025–26
+    date: Dec 2025 – Feb 2026
   - title: SKKU — Quality Engineering Lab
     detail: Research intern · Causal inference, industrial sensor data, and drift-aware monitoring
-    date: "2025"
+    date: Apr – Nov 2025
 
 honors:
   - title: LG Aimers 7th AI Hackathon — Grand Prize
