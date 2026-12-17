@@ -36,7 +36,7 @@ exclude:
   - vendor
 
 scholar:
-  first_name: [Yuchan, Y.-C.]
+  first_name: [Yuchan, Yu-Chan, Y.-C.]
   last_name: [Lee]
   locale: en
   source: /_bibliography/

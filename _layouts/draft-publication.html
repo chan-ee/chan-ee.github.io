@@ -6,13 +6,15 @@
   <div>
     <h3>{% if entry.paper %}<a href="{{ entry.paper | escape }}">{{ title }}</a>{% else %}{{ title }}{% endif %}</h3>
     {% if entry.author_array.size > 0 %}
-    <p class="pub-authors">
+    <p class="pub-authors"{% if entry.author_language %} lang="{{ entry.author_language | escape }}"{% endif %}>
       {%- for author in entry.author_array -%}
         {%- assign first = author.first | strip -%}
         {%- assign last = author.last | strip -%}
         {%- capture author_name -%}{{ first }} {{ last }}{%- endcapture -%}
         {%- if last == 'others' -%}
           et al.
+        {%- elsif last == site.data.profile.korean_name -%}
+          <span class="author">{{ author_name | strip | escape }}</span>
         {%- elsif site.scholar.first_name contains first and site.scholar.last_name contains last -%}
           <span class="author">{{ author_name | strip | escape }}</span>
         {%- else -%}
