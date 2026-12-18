@@ -12,8 +12,8 @@ permalink: /
   <img class="profile-photo" src="{{ profile.photo.path | relative_url }}" alt="Portrait of {{ profile.name | escape }}" width="{{ profile.photo.width }}" height="{{ profile.photo.height }}">
   {% endif %}
   <div class="intro-details">
-    <p>I enjoy questioning common assumptions in machine learning and developing simple, principled approaches to challenging problems.</p>
-    <p class="interest"><strong>Research interests:</strong> Representation learning, multimodal learning, and robust generalization.</p>
+    <p>I am broadly interested in machine learning, particularly in understanding why existing methods work, where they fall short, and what we can learn from both. I enjoy questioning common assumptions and exploring fundamental research questions, with the belief that a deeper understanding of problems often leads to simpler and more effective solutions.</p>
+    <p class="interest"><strong>My research interests</strong> span representation learning, multimodal learning, foundation models, and generalization.</p>
     <div class="profile-links">
       {% for link in profile.contact %}
       <a href="{{ link.url | escape }}">{{ link.label }}{% if link.external %} <span aria-hidden="true">↗</span>{% endif %}</a>
