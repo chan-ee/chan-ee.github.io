@@ -31,9 +31,9 @@ ongoing_research:
   - topic: AI-generated video detection
     status: Under review
     summary: Investigating methods for reliable detection of AI-generated videos.
-  - topic: Wearable anomaly detection
+  - topic: Multimodal anomaly detection
     status: Under review
-    summary: Combining time-series and tabular biometric signals to detect anomalies and generate personalized feedback.
+    summary: Exploring multimodal learning for reliable anomaly detection in wearable data.
   - topic: Surrogate-assisted reinforcement learning for process optimization
     status: Under review
     summary: Exploring Gaussian process surrogates and multi-objective reinforcement learning for textile dyeing optimization.
