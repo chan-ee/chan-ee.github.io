@@ -77,7 +77,7 @@ permalink: /
         {% endif %}
         {% if item.summary %}<p class="honor-summary">{{ item.summary | escape }}</p>{% endif %}
       </div>
-      <span class="date">{{ item.date }}</span>
+      {% if item.date %}<span class="date">{{ item.date }}</span>{% endif %}
     </li>
     {% endfor %}
   </ul>
