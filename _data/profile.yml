@@ -45,10 +45,10 @@ education:
 
 experience:
   - title: Seoul National University — Data AI Lab
-    detail: Research intern · Time-series representation learning and foundation-model analysis
+    detail: Research intern · Studied time-series representation learning and explored the robustness and adaptation of time-series foundation models.
     date: Jul – Sep 2026
   - title: KAIST — Data Science & AI Lab (DSAIL)
-    detail: Research intern · Temporal graphs and recommendation
+    detail: Research intern · Investigated explainability in temporal graph neural networks and explored improvements to recent LLM-based recommender systems through controlled experiments.
     date: Dec 2025 – Feb 2026
   - title: SKKU — Quality Engineering Lab
     detail: Research intern · Causal inference, industrial sensor data, and drift-aware monitoring
