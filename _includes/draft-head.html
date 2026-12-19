@@ -1,21 +1,27 @@
 {%- assign profile = site.data.profile -%}
 {%- assign canonical = page.url | absolute_url -%}
+{%- assign page_title = site.title -%}
+{%- if page.url != '/' and page.title -%}
+  {%- assign page_title = page.title | append: ' | ' | append: site.title -%}
+{%- endif -%}
+{%- assign page_description = page.description | default: site.description -%}
 {%- assign contact_profiles = profile.contact | where: 'external', true | map: 'url' | push: profile.github -%}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{{ site.title | escape }}</title>
-<meta name="description" content="{{ site.description | escape }}">
+<title>{{ page_title | escape }}</title>
+<meta name="description" content="{{ page_description | escape }}">
 <meta name="theme-color" content="#fcfcfd">
 <link rel="canonical" href="{{ canonical }}">
 <meta property="og:type" content="website">
-<meta property="og:title" content="{{ site.title | escape }}">
-<meta property="og:description" content="{{ site.description | escape }}">
+<meta property="og:title" content="{{ page_title | escape }}">
+<meta property="og:description" content="{{ page_description | escape }}">
 <meta property="og:url" content="{{ canonical }}">
 <meta property="og:site_name" content="{{ profile.name | escape }}">
 <meta name="twitter:card" content="summary">
 {% if profile.google_site_verification != empty -%}
 <meta name="google-site-verification" content="{{ profile.google_site_verification | escape }}">
 {%- endif %}
+{% if page.url == '/' %}
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -36,3 +42,4 @@
   }
 }
 </script>
+{% endif %}

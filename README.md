@@ -18,6 +18,7 @@ bundle exec jekyll serve
 - **논문**은 `_bibliography/papers.bib`에서 관리합니다. `selected = {true}`를 추가하면 홈페이지에 표시됩니다. 저자 이름은 실제 순서대로 `Last, First and Last, First` 형식으로 입력합니다. 앞 세 명이 공동 제1저자이면 `equal_contributors = {3}`을 사용합니다. `summary`에는 핵심 기여 한 문장을, `paper`, `code`, `project`에는 확인한 링크를 입력합니다.
 - **News**는 `_news/`의 Markdown 파일을 추가하면 됩니다. 날짜와 시간대를 지정하면 최신 순으로 표시됩니다.
 - **학력·연구 경험·수상·연락처**는 `_data/profile.yml`에서 수정합니다. 자기소개 본문은 `index.html`에 있습니다. 내용을 수정한 날짜는 `last_updated`에 갱신합니다.
+- **Personal** 페이지의 목표와 취미는 `personal.html`에서 수정합니다.
 
 ## 배포와 주소 이전
 

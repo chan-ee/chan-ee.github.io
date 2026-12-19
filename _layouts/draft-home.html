@@ -7,16 +7,19 @@
 </head>
 <body>
 {% assign profile = site.data.profile %}
+{% assign home = '/' | relative_url %}
+{% if page.url == '/' %}{% assign home = '' %}{% endif %}
 <a class="skip-link" href="#main">Skip to content</a>
 <header>
   <div class="nav-inner">
-    <a class="brand" href="#about" aria-label="{{ profile.name }}, Home">{{ profile.name }}</a>
+    <a class="brand" href="{{ home }}#about" aria-label="{{ profile.name }}, Home">{{ profile.name }}</a>
     <nav aria-label="Main navigation">
-      <a href="#about">About</a>
-      <a href="#publications">Publications</a>
-      <a href="#education">Education</a>
-      <a href="#experience">Experience</a>
-      <a href="#honors">Honors</a>
+      <a href="{{ home }}#about">About</a>
+      <a href="{{ home }}#publications">Publications</a>
+      <a href="{{ home }}#education">Education</a>
+      <a href="{{ home }}#experience">Experience</a>
+      <a href="{{ home }}#honors">Honors</a>
+      <a href="{{ '/personal/' | relative_url }}"{% if page.url == '/personal/' %} aria-current="page"{% endif %}>Personal</a>
       <button type="button" class="theme" id="theme" aria-label="Switch to dark theme" title="Switch color theme" hidden>◐</button>
     </nav>
   </div>
@@ -26,7 +29,7 @@
 </main>
 <footer>
   <span>© {{ profile.name }} · Last updated {{ profile.last_updated | date: "%B %Y" }}</span>
-  <a href="#about">Back to top <span aria-hidden="true">↑</span></a>
+  <a href="{% if page.url == '/' %}#about{% else %}#main{% endif %}">Back to top <span aria-hidden="true">↑</span></a>
 </footer>
 </body>
 </html>
