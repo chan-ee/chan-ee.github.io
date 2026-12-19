@@ -28,9 +28,9 @@ knows_about:
   - Multimodal learning
 
 ongoing_research:
-  - topic: Temporal cues in video detection
+  - topic: AI-generated video detection
     status: Under review
-    summary: Studying how motion and single-frame cues contribute to detecting AI-generated videos.
+    summary: Investigating methods for reliable detection of AI-generated videos.
   - topic: Wearable anomaly detection
     status: Under review
     summary: Combining time-series and tabular biometric signals to detect anomalies and generate personalized feedback.
