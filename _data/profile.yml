@@ -34,6 +34,9 @@ ongoing_research:
   - topic: Wearable anomaly detection
     status: Under review
     summary: Combining time-series and tabular biometric signals to detect anomalies and generate personalized feedback.
+  - topic: Surrogate-assisted reinforcement learning for process optimization
+    status: Under review
+    summary: Exploring Gaussian process surrogates and multi-objective reinforcement learning for textile dyeing optimization.
 
 education:
   - title: Korea Advanced Institute of Science and Technology (KAIST)
