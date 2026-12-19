@@ -62,6 +62,11 @@ honors:
     date: "2025"
   - title: Global Quantum AI Competition — Silver Prize
     rank: 3rd of 226 participants
+    summary: Developed and evaluated quantum generative models for structured distributions, focusing on sampling fidelity and diversity.
+    date: "2026"
+  - title: K-League × UOS Open AI Competition
+    rank: 8th place
+    summary: Developed a sequence modeling approach for spatiotemporal prediction of football pass destinations.
     date: "2026"
   - title: Dean's List, Sungkyunkwan University
     detail: Spring and fall semesters
