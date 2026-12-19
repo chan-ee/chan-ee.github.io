@@ -58,7 +58,7 @@ honors:
   - title: LG Aimers 7th AI Competition — Grand Prize
     rank: 1st place of 2570 participants
     detail: Team lead · Minister of Employment and Labor Award
-    summary: Developed a robust time-series forecasting model for menu demand.
+    summary: Developed a robust time-series forecasting framework integrating temporal dependencies and contextual information, achieving the best predictive performance.
     date: "2025"
   - title: Global Quantum AI Competition — Silver Prize
     rank: 3rd of 226 participants
